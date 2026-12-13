@@ -1,5 +1,10 @@
-
+# Deployed Gradio interface
 gradio
+
+# Tracked Streamlit prototype (app/streamlit_prototype.py)
+streamlit
+
+# PDF processing and model inference
 PyMuPDF>=1.24.0
 torch>=2.2.0
 transformers>=4.51.0
