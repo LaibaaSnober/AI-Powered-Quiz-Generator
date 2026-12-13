@@ -1,24 +1,15 @@
-
 # Model Information
 
-This project uses the Qwen3-4B language model for MCQ generation.
+## Base Model
+The project documentation identifies Qwen3-4B as the base language model used for MCQ generation. Confirm the exact model identifier and revision against the training notebook and deployed application before final submission.
 
 ## Fine-Tuning
+The project uses LoRA (Low-Rank Adaptation) for parameter-efficient fine-tuning.
 
-The model was fine-tuned using LoRA (Low-Rank Adaptation).
+## Files in This Folder
+- `adapter_config.json` — LoRA adapter configuration.
 
-## Model Usage
+**Important:** The adapter configuration is not the trained adapter itself. The trained adapter weight files (for example, `.safetensors`) are not currently visible in this repository folder. Add a reliable model download location or documented download script before claiming the repository is independently runnable.
 
-- Load the base Qwen model.
-- Load the trained LoRA adapter.
-- Generate multiple-choice questions from extracted PDF content.
-
-## Model Files
-
-The trained adapter files and configuration should be stored separately or provided through a reliable download source.
-
-Large model files are not committed directly to this repository.
-
-## Note
-
-The model is intended for educational quiz generation and may produce incorrect or incomplete outputs.
+## Intended Use and Limitations
+The model is intended for educational quiz generation from study material. Generated questions, answer keys, explanations, and source references may be incorrect and should be checked by the user.
