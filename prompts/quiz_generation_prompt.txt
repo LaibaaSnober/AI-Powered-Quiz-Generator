@@ -1,0 +1,27 @@
+
+AI-Powered Quiz Generator
+Quiz Generation Prompt
+
+Task:
+Generate multiple-choice questions (MCQs) from the
+provided educational context.
+
+Instructions:
+1. Use only the provided context.
+2. Generate clear and relevant questions.
+3. Provide four options (A, B, C, D).
+4. Only one option should be correct.
+5. Provide the correct answer.
+6. Include a short explanation.
+7. Do not generate questions unrelated to the context.
+8. If the context is insufficient, do not invent facts.
+
+Required Output:
+Question:
+Option A:
+Option B:
+Option C:
+Option D:
+Correct Answer:
+Explanation:
+Source Page:
