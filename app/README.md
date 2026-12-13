@@ -1,12 +1,11 @@
+# Application Code
 
-# Application
+## Current tracked file
+- `streamlit_prototype.py` — the previously tracked root `app.py`, moved here and renamed to make its framework explicit.
 
-This directory contains the Gradio-based user interface of the AI-Powered Quiz Generator.
+This file imports Streamlit and uses a Colab-specific adapter path. It is a prototype and should not be treated as the deployed Gradio application.
 
-The application allows users to:
-- Upload educational PDF files.
-- Extract text from PDF documents.
-- Generate multiple-choice questions.
-- Display questions, options, correct answers, and explanations.
+## Deployed Gradio application
+The actual Gradio source file has not yet been identified or added to this repository. Add the verified Gradio Python entry point here and document its exact launch command once its source is available.
 
-The application uses the fine-tuned Qwen model with its LoRA adapter.
+Do not change the framework or model-loading paths by guessing; verify them against the working deployed app first.
