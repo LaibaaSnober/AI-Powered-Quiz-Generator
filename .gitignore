@@ -1,0 +1,28 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+.DS_Store
+Thumbs.db
+
+# Training checkpoints and large model files
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
