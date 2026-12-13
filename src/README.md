@@ -1,12 +1,11 @@
+# Reusable Source Code
 
-# Source Code
+This folder is reserved for reusable Python modules separated from the user interface, such as:
+- PDF text extraction helpers
+- Text cleaning and chunking
+- Model loading
+- Prompt construction
+- MCQ parsing and output validation
+- Evaluation utilities
 
-This directory contains reusable Python source code for the AI-Powered Quiz Generator.
-
-The source code may include:
-- Text preprocessing utilities
-- Model loading functions
-- Quiz generation logic
-- Supporting helper functions
-
-Application-specific code is maintained separately in the app directory.
+No reusable Python module files are currently tracked here. Add only code that is actually used by the application or experiments; avoid placeholder modules.
