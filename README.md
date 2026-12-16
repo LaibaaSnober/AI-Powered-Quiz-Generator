@@ -93,11 +93,3 @@ The currently recorded Gradio share URL is stored in [reports/live_app_url.txt](
 
 ## Responsible Use and Limitations
 Generated questions, answer keys, explanations, and source references may be incorrect or incomplete. Users should verify generated content against the original study material. The project is for educational practice, not professional advice.
-
-## Remaining Repository Completion Items
-- Add the actual deployed Gradio source code and exact run command.
-- Add a reproducible trained-adapter download link or script.
-- Verify dataset licences and document original source URLs.
-- Add final PDF deliverables and actual evaluation evidence under `reports/`.
-- Add prompt version history and measured latency/failure results.
-- Ensure notebooks run top-to-bottom with fixed random seeds.
